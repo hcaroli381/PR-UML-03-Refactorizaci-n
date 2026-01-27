@@ -1,4 +1,4 @@
-package agenda.app;
+package agenda.dominio;
 
 import java.util.Scanner;
 
